@@ -1,0 +1,47 @@
+{
+    "tender_id": "TENDER-2026-001",
+    "title": "Digital Transformation Grant",
+    "description": "Funding opportunity for organizations implementing digital transformation projects.",
+    "criteria": [
+        {
+            "id": "C001",
+            "name": "Eligible Country Registration",
+            "description": "The organization must be legally registered in an eligible country.",
+            "field": "registration_country",
+            "required_value": "Portugal",
+            "mandatory": true
+        },
+        {
+            "id": "C002",
+            "name": "Minimum Annual Revenue",
+            "description": "The organization must have an annual revenue of at least 100000 euros.",
+            "field": "annual_revenue",
+            "required_value": 100000,
+            "mandatory": true
+        },
+        {
+            "id": "C003",
+            "name": "Previous Project Experience",
+            "description": "The organization must have experience in at least two digital transformation projects.",
+            "field": "completed_projects",
+            "required_value": 2,
+            "mandatory": true
+        },
+        {
+            "id": "C004",
+            "name": "Financial Documentation",
+            "description": "The organization must provide its latest financial statement.",
+            "field": "financial_statement",
+            "required_value": true,
+            "mandatory": true
+        },
+        {
+            "id": "C005",
+            "name": "Quality Certification",
+            "description": "The organization should hold a recognized quality certification.",
+            "field": "quality_certification",
+            "required_value": true,
+            "mandatory": false
+        }
+    ]
+}
