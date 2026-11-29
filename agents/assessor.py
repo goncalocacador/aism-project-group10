@@ -119,10 +119,13 @@ class AssessorAgent:
                     f"could not be evaluated."
                 )
 
+        
         return {
             "task_id": task["task_id"],
             "criterion_id": task["criterion_id"],
             "criterion_name": task["criterion_name"],
+            "description": task["description"],
+            "field": task["field"],
             "status": status,
             "justification": justification,
             "mandatory": task["mandatory"],
