@@ -1,0 +1,81 @@
+{
+    "organization_name": "TechSolutions Portugal",
+    "tender_title": "Digital Transformation Grant",
+    "final_decision": "eligible_pending_evidence",
+    "summary": "The organization's eligibility is pending the submission of mandatory missing evidence.",
+    "criteria": [
+        {
+            "task_id": "TASK-001",
+            "criterion_id": "C001",
+            "criterion_name": "Eligible Country Registration",
+            "description": "The organization must be legally registered in an eligible country.",
+            "field": "registration_country",
+            "status": "met",
+            "justification": "The organization's registration_country matches the required value.",
+            "mandatory": true,
+            "observed_value": "Portugal"
+        },
+        {
+            "task_id": "TASK-002",
+            "criterion_id": "C002",
+            "criterion_name": "Minimum Annual Revenue",
+            "description": "The organization must have an annual revenue of at least 100000 euros.",
+            "field": "annual_revenue",
+            "status": "met",
+            "justification": "The organization meets the minimum required value of 100000.",
+            "mandatory": true,
+            "observed_value": 150000
+        },
+        {
+            "task_id": "TASK-003",
+            "criterion_id": "C003",
+            "criterion_name": "Previous Project Experience",
+            "description": "The organization must have experience in at least two digital transformation projects.",
+            "field": "completed_projects",
+            "status": "met",
+            "justification": "The organization meets the minimum required value of 2.",
+            "mandatory": true,
+            "observed_value": 3
+        },
+        {
+            "task_id": "TASK-004",
+            "criterion_id": "C004",
+            "criterion_name": "Financial Documentation",
+            "description": "The organization must provide its latest financial statement.",
+            "field": "financial_statement",
+            "status": "needs_evidence",
+            "justification": "The required evidence for financial_statement has not been provided.",
+            "mandatory": true,
+            "observed_value": null
+        },
+        {
+            "task_id": "TASK-005",
+            "criterion_id": "C005",
+            "criterion_name": "Quality Certification",
+            "description": "The organization should hold a recognized quality certification.",
+            "field": "quality_certification",
+            "status": "met",
+            "justification": "The organization satisfies the requirement for quality_certification.",
+            "mandatory": false,
+            "observed_value": true
+        }
+    ],
+    "missing_evidence": [
+        {
+            "criterion_id": "C004",
+            "criterion_name": "Financial Documentation",
+            "description": "The organization must provide its latest financial statement.",
+            "field": "financial_statement",
+            "mandatory": true,
+            "reason": "The required evidence for financial_statement has not been provided.",
+            "observed_value": null
+        }
+    ],
+    "statistics": {
+        "total_criteria": 5,
+        "met": 4,
+        "not_met": 0,
+        "needs_evidence": 1,
+        "missing_evidence": 1
+    }
+}
