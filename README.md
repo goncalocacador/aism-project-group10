@@ -59,7 +59,7 @@ The project uses only Python standard library modules.
 #### Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/goncalocacador/aism-project-group10.git
 cd aism-project-group10
 ```
 
